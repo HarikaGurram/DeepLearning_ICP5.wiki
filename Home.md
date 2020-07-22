@@ -7,6 +7,7 @@ The goal of this ICP is to get a a basic understanding of the working of LSTM an
 **Technology and Software Used:**
 
 Jupyter Notebook
+
 Python3.7
 
 **Assignment:**
